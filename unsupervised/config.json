@@ -1,0 +1,34 @@
+{
+  "n": 5000,
+  "drift_at": 2500,
+  "width": 500,
+  "scale": 1.0,
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "stationary_seed_start": 0,
+  "stationary_seed_count": 100,
+  "gradual_onset_probability": 0.1,
+  "stable_probability_threshold": 0.01,
+  "warmup_samples": 500,
+  "detection_horizon": 1000,
+  "alarm_cooldown": 250,
+  "adwin": {
+    "delta": 0.002,
+    "threshold_rule": "warmup_median",
+    "calibration_samples": 500
+  },
+  "page_hinkley": {
+    "min_instances": 30,
+    "delta": 0.005,
+    "threshold": 200.0,
+    "alpha": 0.9999,
+    "mode": "both"
+  },
+  "ks": {
+    "reference_window": 500,
+    "current_window": 200,
+    "step": 200,
+    "family_alpha": 0.05,
+    "features": 2,
+    "repeated_test_spending": "alpha_j = alpha / (features * j * (j + 1))"
+  }
+}
